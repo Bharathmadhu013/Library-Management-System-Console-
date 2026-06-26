@@ -49,7 +49,7 @@ Ensure your local machine has the appropriate compiler/runtime environment insta
 2. **Compile the source code:**
    * **Java:**
      ```bash
-     javac Main.java
+     javac *.java
      ```
  
 
@@ -81,4 +81,4 @@ Enter Book Title : Alices adventures in wonderland
 Enter Author Name : Lewis Carroll
 Book Added Successfully.
 
----
+
